@@ -2,6 +2,10 @@
 
 week 1: social media and society
 
+N.B. Friday timetabling:
+
+* classes on Fri 19th January and Friday 2nd February will start at 14.30
+
 ## today's practical exericse:
 
 in this week's practical exercise, we'll use TAGS (https://tags.hawksey.info/) to scrape & visualise tweets.
