@@ -382,6 +382,7 @@ https://www.poynter.org/news/ultimate-guide-bust-fake-tweeters-video-toolkit-10-
 * use some of these tools / methods to spot some bots
 * a good way to trawl for bots is popular hashtags
 * or try [https://twitter.com/probabot_](https://twitter.com/probabot_) (a tweeting version of botometer)
+* add your bot to the [possibly-a-bot](https://pad.okfn.org/p/bots) list
 
 continue this exercise during the week...
 
