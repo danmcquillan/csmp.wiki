@@ -1,6 +1,6 @@
 ## IS71055B Critical Social Media Practices (2016-17) - practice assessment
 
-Pick an idea for a campaign, investigation or other intervention and apply at least two social media practices in that context. You can use methods we've tried this term and / or other related methods. The idea _does not_ need to be related to your written assessment topic. 
+Pick an idea for a campaign, investigation or other intervention and apply at least two social media practices in that context. You can use methods we've tried this term and / or other related methods. Your idea for the practical assessment does _not_ need to be related to your written assessment topic. 
 
 The aim of the assessment is for you to try some practical approaches with a sense of purpose. However, you do _not_ to produce a completed campaign or intervention. Rather, try to critically analyse the methods based on your experience.
 
