@@ -1,0 +1,464 @@
+## is71055b week 5 
+
+social networks and social movements
+
+## socialnetworks exercise
+
+clearly the effect of social networks on society is mixed. however, for the purposes of this exercise, i want you to take a position on the following question:
+
+* _do social networks have a an overall positive or negative effect on society?_
+
+## 
+
+* consider the actual social networking effect of the platforms 
+* i.e. _not_ the facebook newsfeed, or twitter as a source of trending news
+* but the groups, communities and collectivities that form 
+* these could be long term (family connections on facebook) or short term (protest hashtag on twitter)
+* consider both the upsides (e.g. finding people you identify with) and the downsides (e.g. being tracked or surveilled)
+
+## 
+
+the process:
+
+1. take a position on the positive or negative side
+1. people from each side take turns to make a point
+1. then people may change sides if desired
+1. \- repeat \-
+
+
+
+
+
+## Q. What is a social network?
+
+##  
+
+* understand the way that social networks (as a social form) underpin the power of SNS
+* identify examples of social networks in action
+
+## What is a social network?
+
+* we use social network to describe a platform but it's really a social formation 
+
+* the rise of social networking sites has surfaced the fact that offline social networks are already functioning in all parts of our lives and society
+
+## 
+
+but this doesn't mean that nothing has changed...
+
+## 
+
+Who has the most connections?
+Who is the most 'between'?
+Who is the 'closest'?
+
+![SNA1](images/sna-kite_flo-cut.jpg)
+
+reveal.js/images/sna-kite_flo.jpg
+
+## The Role of Social Networks in Information Diffusion
+
+The Role of Social Networks in Information Diffusion https://arxiv.org/abs/1201.4145
+
+* 253 million subjects!
+* Those who are exposed to signals about friends' information sharing are significantly more likely to spread information, and do so sooner than those who are not exposed.
+* weak ties may play a more dominant role in the dissemination of information online
+
+
+## kinds of networks
+
+http://www.pewinternet.org/files/2014/02/Examples-of-6-kinds-of-network-types-final.pdf
+
+Mapping Twitter Topic Networks: From Polarized Crowds to Community Clusters
+http://www.pewinternet.org/2014/02/20/mapping-twitter-topic-networks-from-polarized-crowds-to-community-clusters/
+
+## 
+
+![](https://familyinequality.files.wordpress.com/2014/08/graph-25487.png)
+
+
+
+
+## Katrina PeopleFinder
+
+http://www.ethanzuckerman.com/blog/2005/09/06/recovery-20-thoughts-on-what-worked-and-failed-on-peoplefinder-so-far/
+
+## Katrina PeopleFinder
+
+* screen scraping
+* globalvoices channel on irc
+* People Finder Interchange Format (PFIF)
+* (http://zesty.ca/pfif/1.4/)
+* XML-based open standard
+
+## ICRC
+
+* structural striation
+* 'reuniting families separated by conflict and disasters' since 1870
+* embedded in international humanitarian law 
+* 'ownership' of a social issue 
+
+## #chennairains
+
+http://www.bbc.co.uk/programmes/p039zz71
+    
+* google docs slack, twitter 
+* 'need rescue' 
+* feed on to googlemaps 
+* crowdsource that i'm willing to help and i'm in the area 
+* needs to work with patchy internet 
+* 2/3g internet and whatsapp
+
+## 
+
+* http://www.thehindu.com/features/metroplus/society/chennai-floods-help-pours-in-via-social-media/article7945550.ece
+* https://qz.com/563397/chennai-floods-once-again-social-media-is-helping-indians-while-the-government-flounders/
+
+## \#blacklivesmatter
+
+<img src="http://cbsnews2.cbsistatic.com/hub/i/r/2015/08/06/06676168-25ed-4cae-825a-866995ac56af/resize/620x/e91b320a2fd91974cc491f863682bac7/4-bnp-tank.jpg" />
+
+
+##  
+
+
+* George Zimmerman was aquitted for the shooting of 17-year-old African-American Trayvon Martin
+* Alicia Garza wrote a Facebook post which ended with: “Black people. I love you. I love us. Our lives matter.”
+* Her friend Patrisse Cullors, read the post in a motel room 300 miles away, reposted Garza’s words using the hashtag #blacklivesmatter
+* With Opal Tometi they set up Twitter & Tumblr accounts sharing #blacklivesmatter, organised marches & later, a “freedom ride” to Ferguson 
+
+## 
+
+http://www.blackpast.org/perspectives/black-lives-matter-growth-new-social-justice-movement
+
+https://www.theguardian.com/world/2015/jul/19/blacklivesmatter-birth-civil-rights-movement
+
+http://www.wired.com/2015/10/how-black-lives-matter-uses-social-media-to-fight-the-power/
+
+_"it has become a community reflex to record interactions with police"_
+
+
+## decentralised but coordinated
+
+* no leaders in the conventional sense: no Martin Luther King or Malcolm X, no single charismatic voice that claims to speak for the many
+* the new civil rights movement combines localised power structures with an inclusive ethos that consciously incorporates women, lesbian, gay, bisexual, transgender and queer activists
+* “We didn’t need institutions to do it” 
+* "decentralised but coordinated"
+
+
+## surveillance
+
+* surveillance of BLM social media by federal law enforcement agencies
+* 'According to two August 11th, 2014 reports, a DHS FEMA “WatchOps officer” used information from Twitter and Vine to monitor the riots and reproduced a map, originally created by a Reddit user, of conflict zones.'
+* Reporting that nationwide silent vigils being planned & spread on social media with the hashtag #NMOS14
+* ...It also mentioned that NYPD’s counterterrorism intelligence organization would be “monitoring the situation.”  
+
+## 
+
+* https://theintercept.com/2015/07/24/documents-show-department-homeland-security-monitoring-black-lives-matter-since-ferguson/
+* https://www.aclunc.org/blog/facebook-instagram-and-twitter-provided-data-access-surveillance-product-marketed-target
+* http://www.eastbayexpress.com/oakland/oakland-cops-quietly-acquired-social-media-surveillance-tool/Content?oid=4747526
+
+
+
+## 15m
+
+<img src="http://procinctu.info/wp-content/uploads/2012/09/nobody-expects.jpg" />
+
+## Democracy in the age of viral reality
+
+* http://johnpostill.com/2011/11/02/democracy-in-the-age-of-viral-reality-2/
+
+* twitter & protests
+* 40 protestors decided to camp out...
+* assemblies -> from squares to neighbourhoods
+* Ley Sinde: internet politics <-> Democracia Real Ya!
+
+## 
+
+* http://johnpostill.com/2011/11/15/democracy-in-the-age-of-viral-reality-4/ Both the Internet and the square are central tropes in the 15-M imaginary.
+
+"Both the Internet and the square are central tropes in the 15-M imaginary. Participants reject any separation between online and offline, or between the digital and the analogic. They see these two spheres as mutually constitutive and emphasise the ‘horizontal’ nature of communicative flows across internet and co-present spaces"
+
+
+
+## networks and storytelling 
+
+Narrating Networks: Exploring the Affordances of Networks as Storytelling Devices in Journalism
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2806640
+
+* exploring associations around single actors
+* detecting key players
+* mapping alliances and oppositions
+* exploring the evolution of associations over time
+* revealing hidden ties
+
+##  Social Network Analysis Reveals Full Scale of Kremlin's Twitter Bot Campaign 
+
+https://globalvoices.org/2015/04/02/analyzing-kremlin-twitter-bots/
+
+## 
+
+<img src="https://globalvoicesonline.org/wp-content/uploads/2015/04/Nemtsov-Tweets-Bot-Network.png" />
+
+## 
+
+* Most of the bots follow many others, giving them each a high follower/followed count
+* 87% of profiles had no timezone information and 92% no Twitter favorites. 
+* in randomized sample of 11,282 Twitter users only 51% had no timezone and only 15% had no favorites
+* change from Russian language to English with the single error message “RSS in offline mode”—presumably caused by a glitch in their control software
+
+## the entities can also be textual
+
+Wikileaks Iraq: how to visualise the text 
+
+* http://www.theguardian.com/news/datablog/2010/dec/16/wikileaks-iraq-visualisation
+* http://jonathanstray.com/wp-content/uploads/2010/12/SIGACTS-dec-2006-hi-res2.jpg
+
+
+## scrutinizing a network of likes on Facebook 
+
+the case of the "Stop Islamization of the World" page 
+
+http://thepoliticsofsystems.net/2013/07/scrutinizing-a-network-of-likes-on-facebook-and-some-thoughts-on-network-analysis-and-visualization/
+
+* clusters; anti-islam, defence leagues, israel (& tattoo)
+* see networks as 'slices'
+* PageRank: asymmetry of status flow
+* betweenness centrality: the role of “We Stand With Israel – Siotw”
+
+## social network analysis as discrimination?
+
+Facebook patents technology to help lenders discriminate against borrowers based on social connections
+
+http://venturebeat.com/2015/08/04/facebook-patents-technology-to-help-lenders-discriminate-against-borrowers-based-on-social-connections/
+
+see also the class on algorithms
+
+
+
+## break
+
+![](https://media.giphy.com/media/3otPos8rtgZade3lXW/giphy.gif)
+
+## introducing gephi
+
+* menus on the right hand side are to calculate metrics
+* those on the left hand side for visualisation
+* also a bottom menu with tick boxes and sliders for labels & edges
+
+there are many ways to analyse and visualise networks in gephi. the gephi website has some useful guides & tutorials. 
+
+* https://gephi.org/tutorials/gephi-tutorial-quick_start.pdf
+* https://gephi.org/users/tutorial-layouts/
+
+## TAGS as source of data
+
+* TAGS isn't really suitable for large scale data collection
+* e.g. tracking #trump to 'see what people in the usa think'
+* better for smaller numbers and more specific issues
+* and also for something where you have, or are developing, domain knowledge
+* for a 'thicker' analysis
+
+## getting tags data in to gephi
+
+from TAGS explorer
+
+* append "&output=true" to the TAGS explorer url
+* note may need to allow pop-ups
+* copy & paste in to a text file or a spreadsheet 
+* save as .csv (comma separated variable)
+
+## import into  gephi 
+
+* file > open
+* select csv
+* will see 'parallel edges detected, remember to choose a merge strategy': this should be 'Sum'
+
+##   
+
+view the network in 
+
+* overview
+* data laboratory
+* if 'labels' is blank, use 'copy data to other column' to copy twitter handles from id to label
+
+## menus
+
+* the left hand menu is for appearances (including layout algorithms)
+* the right hand menu is for statistics & filters (e.g. degree, clustering)
+* the pop-up bottom menu is for zoom, edges & labels
+
+## layout algorithm
+
+* layout > force atlas 2
+* if outliers, may need to select 'stronger gravity'
+* if clusters are too closely packed, may need to boost 'scaling'
+* hover over a node to see the connections
+* right-click to 'select in data laboratory'
+
+## background on force atlas
+
+http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0098679
+
+"Noack relies on the very intuitive approach of Newman [13], [14]: actors have more relations inside their community than outside, communities are groups with denser relations. Newman proposes an unbiased measure of this type of collective proximity, called “modularity”. Noack [12] has shown that force-directed layouts optimize this measure: communities appear as groups of nodes. Force-directed layouts produce visual densities that denote structural densities. "
+
+_layouts are for visualisation, they don't represent something fundemantal about the network_
+
+## labels
+
+* on the bottom menu, tick the box to show the labels
+* use the slider to scale. you can also change the font & font size
+* in the 'appearance' menu: node > label size > attribute > degree
+
+## filters
+
+* from the right hand menu, drag the topology/degree range filter in to the queries box below
+* use the slider to see if there's an underlying structure of high degree nodes
+
+## clustering
+
+* statistics > modularity class > run
+* appearance > node > colour > modularity class
+* change resolution in modularity class
+* also change colour palette
+* filter for modularity class: filter > attributes > equal > modularity class
+
+## betweenness 
+
+* on the right hand 'statistics' tab
+* choose 'Network Diameter'
+* calculates 'Betweenness Centralist Distribution' (& some other metrics)
+* on the left hand 'appearance' tab, choose node->size->ranking->Betweenness Centrality
+
+## preview tab
+
+* Tweak the appearance of your graph before exporting a publication quality image
+* hit 'refresh' to see changes
+
+## more on filters...
+
+Gephi Tutorial: Filtering Networks 
+https://www.youtube.com/watch?v=UrrWA_t1rjc
+
+see the important nodes e.g. filters > topology > degree range 
+
+
+## assessment exercise
+
+* read the written & practical assessments (on learn.gold)
+* discuss in pairs
+* we will have a Q&A
+* i will give you some do's and don'ts
+
+AFTER READING WEEK: peer exercise on developing ideas, + submission of draft ideas for my feedback
+
+
+
+## assessments: do's and don'ts
+
+
+## written: heuristics
+
+DO
+
+* include your own viewpoint & experiences
+* make an argument, and back up your points
+* structure your text
+* use examples, case studies or evidence
+* go beyond the course material
+* include multiple sources! (references)
+* be critical and reflective
+* N.B proofreading
+
+DON'T
+
+* write a tour of the lecture slides
+
+## practical: heuristics
+
+
+DO
+
+* consider carefully what to investigation 
+* choose a topic that interests you (don't be bored)
+* show evidence of your work (even if the results are not great)
+* try a combination of techniques
+* show how you've learned from your experiments (this can be positive or negative)
+* consider what is missing (from the available tools, from the data, from the wider context)
+* make some conclusions based on your work (these can be narrow or broad). 
+
+
+## netvizz 
+
+* install netvizz
+* https://apps.facebook.com/netvizz/
+
+## quick / useful features
+
+* link stats - provides statistics for links shared on Facebook 
+*  search - interface to Facebook's search function 
+
+also: 
+* page data - creates networks and tabular files for user activity around posts on pages (see next few slides)
+* page like network - creates a network of pages connected through the likes between them  (http://thepoliticsofsystems.net/2013/07/scrutinizing-a-network-of-likes-on-facebook-and-some-thoughts-on-network-analysis-and-visualization/)
+
+
+## choose a facebook page
+
+e.g. https://www.facebook.com/SfCKmovement/
+
+use one of the search tools to find the page ID
+
+* https://tools.digitalmethods.net/netvizz/facebook/netvizz/index.php?module=search
+* https://lookup-id.com/
+
+## scrape the page data
+
+* paste the page ID in to the 'page id' box
+* leave at the default 'last 50 posts'
+* choose 'get full data'
+* choose 'posts by page & users'
+
+## you should see...
+
+* "Trying to get 50 posts..."
+* "Retrieved data for 50 posts.
+* comments retrieved.
+* Now digging for reactions (~681) and comments"
+
+download and unzip the file
+
+## exploring the output  
+
+in a text editor, open
+
+* fanspercountry
+* statsperday
+
+in a spreadsheet, open
+
+* fullstats: view the most liked post in a browser
+* comments: can you view the most commented post?
+
+##  
+
+for the comment, you can take the second part of the post_id number and append it to the page url for posts
+
+e.g. if the post_id is 1423629027918603_1745244705757032 and the group is https://www.facebook.com/SfCKmovement/ paste https://www.facebook.com/SfCKmovement/posts/1745244705757032/ in the browser
+
+## open in gephi
+
+* open the gdf file in gephi
+* check the nodes in the data laboratory; you will see that some are users and some are posts
+* in 'overview', colour the nodes by type: appearance > nodes > colour > type
+* which users are interacting with many posts? which with only 1 or 2? which posts had the most interactions?
+
+## 
+
+* in overview, hover over a popular post 
+* right click, 'select in data laboratory': can you assess why it was popular?
+* in statistics, run modularity with a weighting so you get 5 or less 'communities'
+* colour the nodes by modularity class: does this show you anything new / potentially interesting?
+
+## that's all folks
