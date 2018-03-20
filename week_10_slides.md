@@ -133,7 +133,7 @@ internet of things? uh oh...
 
 ## break
 
-[who are you looking at... graphic]
+![](https://cdn.arstechnica.net/wp-content/uploads/2017/03/sysmonicon.jpg)
 
 ## gpg
 
